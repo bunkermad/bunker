@@ -7,18 +7,13 @@
 <meta name="referrer" content="no-referrer">
 <title>bunker</title>
 <style>
-body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #121212; color: #e8e6e3; font: 15px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
-a { color: #5c9dff; text-decoration: none; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 12px; background: #121212; color: #e8e6e3; font: 17px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+a { color: #5c9dff; text-decoration: none; padding: 10px; }
 a:hover { text-decoration: underline; }
 </style>
-<script>
-// the name first; a network that blocks it gets the number
-var go = function (base) { location.replace(base + '/' + location.hash); };
-var stop = new AbortController();
-setTimeout(function () { stop.abort(); }, 3000);
-fetch('https://bunkermad.org/robots.txt', { mode: 'no-cors', cache: 'no-store', credentials: 'omit', signal: stop.signal })
-  .then(function () { go('https://bunkermad.org'); }, function () { go('https://138.2.133.238'); });
-</script>
 </head>
-<body><a href="https://138.2.133.238/">[ Open bunker ]</a></body>
+<body>
+<a href="https://bunkermad.org/">[ Bunker ]</a>
+<a href="https://138.2.133.238/">[ Bunker on eduroam ]</a>
+</body>
 </html>
