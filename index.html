@@ -17,8 +17,8 @@ var go = function (base) { location.replace(base + '/' + location.hash); };
 var stop = new AbortController();
 setTimeout(function () { stop.abort(); }, 3000);
 fetch('https://bunkermad.org/robots.txt', { mode: 'no-cors', cache: 'no-store', credentials: 'omit', signal: stop.signal })
-  .then(function () { go('https://bunkermad.org'); }, function () { go('https://138.2.133.238'); });
+  .then(function () { go('https://bunkermad.org'); }, function () { go('https://92.5.76.200'); });
 </script>
 </head>
-<body><a href="https://138.2.133.238/">[ Open bunker ]</a></body>
+<body><a href="https://92.5.76.200/">[ Open bunker ]</a></body>
 </html>
